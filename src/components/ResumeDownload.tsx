@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-const RESUME_URL = '/Naomi-Nelson-Resume.pdf'
+const RESUME_URL = `${import.meta.env.BASE_URL}Naomi-Nelson-Resume.pdf`
 
 function newChallenge() {
   const a = 2 + Math.floor(Math.random() * 8)

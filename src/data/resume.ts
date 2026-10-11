@@ -1,4 +1,4 @@
-export const HEADSHOT_SRC = '/headshot.jpg'
+export const HEADSHOT_SRC = `${import.meta.env.BASE_URL}headshot.jpg`
 
 export const profile = {
   name: 'Naomi Nelson',

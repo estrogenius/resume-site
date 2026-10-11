@@ -1,0 +1,4 @@
+node_modules
+dist
+.git-broken
+.DS_Store

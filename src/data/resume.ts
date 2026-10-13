@@ -29,7 +29,7 @@ export const experience = [
       'Present findings to senior national and international leadership, guiding pricing and positioning for 20+ product families.',
       'Pitch new product ideas monthly to the international development committee; led creation of 5 new product families.',
       'Forecast sales for upcoming releases and track past launches with Python, R, Excel and SQL to ensure tooling and design spend is recouped.',
-      'Designed and run the departmental summer internship program, managing the intern day to day.',
+      'Designed and ran the departmental summer internship program, managing the intern day to day.',
     ],
   },
   {

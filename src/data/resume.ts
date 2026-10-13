@@ -12,7 +12,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: '4+', label: 'Years in product' },
+  { value: '4', label: 'Years in Product' },
   { value: '10+', label: 'Hrs / week saved' },
   { value: '20+', label: 'Product families shaped' },
   { value: '5', label: 'New families led' },
@@ -48,7 +48,7 @@ export const experience = [
     role: 'Intern',
     dates: 'May 2017 - Aug 2019',
     points: [
-      'Analyzed resident phone-response data to help Supervisors prioritize issues.',
+      'Analyzed resident phone-response data to help supervisors prioritize issues.',
       'Used Python, SQL and Excel to support the Treasurer with data cleaning, financial reports and budget review.',
     ],
   },
@@ -60,7 +60,7 @@ export const work = [
     title: 'Competitive pricing & features database',
     body: 'Planned, designed and shipped a database that feeds auto-generated sales "cheat cards" comparing our products with competitors.',
     result: '10+ hrs / week saved',
-    tools: ['Python', 'SQL', 'Excel'],
+    tools: ['Python', 'SQL', 'Excel', 'Claude API'],
   },
   {
     tag: 'AI',
@@ -72,14 +72,14 @@ export const work = [
   {
     tag: 'Analytics',
     title: 'Sales performance dashboards',
-    body: 'Product- and region-level dashboards tracking release performance across categories to keep resources aligned with sales goals.',
+    body: 'Product and region level dashboards tracking release performance across categories to keep resources aligned with sales goals.',
     result: 'Release tracking at scale',
     tools: ['Power BI', 'Microsoft CEC'],
   },
   {
     tag: 'Research',
     title: 'Voice of Customer & Partner surveys',
-    body: 'Designed customer, dealer partner and economic-sentiment surveys that feed directly into product development and enhancement.',
+    body: 'Designed customer, dealer partner and economic sentiment surveys that feed directly into product development and enhancement.',
     result: 'Roadmap tied to demand',
     tools: ['Qualtrics', 'Survey design'],
   },
@@ -94,14 +94,14 @@ export const work = [
 
 export const skills = [
   { group: 'Methods', items: ['Survey Design', 'Forecasting', 'Visualization', 'A/B Testing'] },
-  { group: 'Languages', items: ['Python', 'SQL', 'R', 'Java', 'VBA'] },
-  { group: 'Programs', items: ['Power BI', 'Excel', 'Tableau', 'Snowflake', 'Qualtrics', 'Alteryx', 'STATA', 'Claude', 'Microsoft Copilot'] },
+  { group: 'Languages', items: ['Python', 'SQL', 'R', 'Java', 'AI Querying'] },
+  { group: 'Programs', items: ['Power BI', 'Excel', 'Tableau', 'Snowflake', 'Qualtrics', 'STATA', 'Claude', 'Microsoft Copilot'] },
   { group: 'Python libraries', items: ['Pandas', 'NumPy', 'Polars', 'Matplotlib', 'yFinance', 'Claude API'] },
 ]
 
 export const education = {
   school: 'University of Wisconsin-Madison',
-  degree: 'B.S. Economics, Math Emphasis. Computer Science Minor.',
+  degree: 'B.S. Economics, Math Emphasis - Computer Science Minor',
   date: 'May 2021',
   courses: ['Econometrics', 'Macro/Microeconomics', 'Data Structures', 'Algorithms', 'Optimization', 'Artificial Intelligence', 'International Trade and Finance'],
 }

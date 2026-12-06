@@ -8,14 +8,14 @@ export const profile = {
   phone: '215-378-2948',
   linkedin: 'https://www.linkedin.com/in/naomi-nelson-341b40102/',
   summary:
-    'Product manager with 4+ years using business data to drive sensible, on-trend product development, from competitive intelligence to sales forecasting. I mix technical skills with economic and business acumen.',
+    'Product manager with 4+ years using Python, SQL, and AI Tools to drive sensible and on trend product development. I mix technical skills with economic and business acumen to provide proven results and create revenue',
 }
 
 export const stats = [
-  { value: '$16M+', label: 'Revenue from 7 new product families in two years' },
+  { value: '$16M+', label: 'Revenue created from product releases' },
   { value: '20+', label: 'Product families released or enhanced' },
-  { value: '4 years', label: 'Of straight sales growth despite economic headwinds' },
-  { value: '80%', label: 'Less time on weekly sales comparisons' },
+  { value: '4 years', label: 'Continuous sales growth despite economic headwinds' },
+  { value: '80%', label: 'Less time spent on model and information updates' },
 ]
 
 export const experience = [
@@ -62,14 +62,14 @@ export const work = [
     tag: 'Automation',
     title: 'Competitive pricing and features database',
     body: 'Planned, designed, and implemented a MySQL database that feeds auto-generated sales "cheat cards" comparing our products with competitors.',
-    result: '80% less time on weekly comparisons',
-    tools: ['MySQL', 'Python', 'Excel', 'Claude API'],
+    result: '80% reduction in time spend on document updating',
+    tools: ['MySQL', 'Python', 'Excel', 'Claude Code'],
   },
   {
     tag: 'AI',
     title: 'Agentic competitor-news scanner',
-    body: 'An agentic AI that scans competitor sources for new products, price increases, and other news, then cleans and confirms what it finds before management sees it.',
-    result: 'Always-on market watch',
+    body: 'An agentic AI that scans competitor sources for new products, price increases, and other updates, then cleans and confirms what it finds before management sees it.',
+    result: 'Constant vigilance, and complete information for critical business decisions',
     tools: ['Claude API', 'Python'],
   },
   {
@@ -77,30 +77,30 @@ export const work = [
     title: 'Sales performance dashboards',
     body: 'Product-level and regional dashboards that track release performance across categories and keep resources aligned with sales goals.',
     result: 'Release tracking at scale',
-    tools: ['Power BI', 'Microsoft CEC'],
+    tools: ['Power BI', 'Microsoft CEC, MY-SQL'],
   },
   {
     tag: 'Research',
     title: 'Voice of Customer and Partner surveys',
     body: 'Customer, dealer partner, and economic sentiment surveys that feed directly into product development and match what users and partners ask for.',
-    result: '7 new product families led',
-    tools: ['Qualtrics', 'Survey design'],
+    result: 'On trend development that meets end user needs',
+    tools: ['Qualtrics', 'Survey design, Python'],
   },
   {
-    tag: 'Leadership',
-    title: 'Summer internship program',
-    body: 'Designed and run the departmental summer internship program end to end, from project scoping to managing the intern day to day.',
-    result: 'Program built from scratch',
-    tools: ['Mentoring', 'Program design'],
+    tag: 'Product Design',
+    title: 'New product introduction and enhancements',
+    body: 'Created design briefs for new products and critical product enhancements, determining and delivering revenue driving features and capabilities in a constantly changing market.',
+    result: '7 product families released, $16 Million in organic sales, 6 more families in development',
+    tools: ['Business Acumen', 'Product design', 'Margin Determination'],
   },
 ]
 
 export const skills = [
   { group: 'Methods', items: ['Survey Design', 'Forecasting', 'Visualization', 'A/B Testing'] },
   { group: 'Languages', items: ['Python', 'SQL', 'R', 'Java', 'VBA'] },
-  { group: 'Programs', items: ['Power BI', 'Excel', 'Tableau', 'Snowflake', 'Qualtrics', 'Alteryx', 'MySQL', 'R Studio', 'STATA', 'Microsoft Copilot'] },
+  { group: 'Programs', items: ['Power BI', 'Excel', 'Tableau', 'Snowflake', 'Qualtrics', 'Alteryx', 'MySQL', 'R Studio', 'STATA'] },
   { group: 'Python libraries', items: ['Pandas', 'NumPy', 'Polars', 'Matplotlib', 'yFinance'] },
-  { group: 'AI', items: ['Claude', 'Claude Code', 'Claude API', 'Agentic coding and querying'] },
+  { group: 'AI', items: ['Claude', 'Claude Code/API', 'Agentic coding and querying'] },
 ]
 
 export const education = {

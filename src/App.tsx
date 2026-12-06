@@ -14,9 +14,9 @@ export default function App() {
     <div style={theme} className="min-h-screen bg-background font-public text-[17px] leading-relaxed text-foreground lg:grid lg:grid-cols-[20rem_1fr]">
       <aside className="flex flex-col gap-6 bg-[#1b2f2d] px-6 py-9 text-[#e9eeeb] lg:sticky lg:top-0 lg:h-screen lg:px-9 lg:py-12">
         <div>
-          <img src={HEADSHOT_SRC} alt="Portrait of Naomi Nelson" className="mb-5 aspect-[4/5] w-32 border-2 border-[#e0b24f] object-cover lg:w-40" />
+          <img src={HEADSHOT_SRC} alt="Headshot of Naomi Nelson" className="mb-5 aspect-[4/5] w-32 border-2 border-[#e0b24f] object-cover lg:w-40" />
           <h1 className="font-fraunces text-4xl font-semibold leading-none">{profile.name}</h1>
-          <p className="mt-3 text-[#b9c8c3]">{profile.title} and competitive data analyst</p>
+          <p className="mt-3 text-[#b9c8c3]">{profile.title} and Data Analyst</p>
         </div>
         <nav aria-label="Sections" className="flex flex-wrap gap-x-5 gap-y-1 lg:flex-col lg:gap-1">
           {nav.map((n) => <a key={n} href={`#${n.toLowerCase()}`} className="border-b-2 border-transparent py-1 hover:border-[#e0b24f] lg:border-b-0 lg:border-l-[3px] lg:pl-3">{n}</a>)}
@@ -32,7 +32,7 @@ export default function App() {
 
       <main className="mx-auto w-full max-w-4xl px-6 py-14 md:px-14 lg:px-16 lg:py-20">
         <section id="about" className="mb-16 scroll-mt-6">
-          <p className="max-w-[28ch] font-fraunces text-3xl leading-snug md:text-4xl">I use business data to decide what a furniture company should make next.</p>
+          <p className="max-w-[28ch] font-fraunces text-3xl leading-snug md:text-4xl">I use data to create products people need.</p>
           <p className="mt-6 max-w-[62ch] text-muted-foreground">{profile.summary}</p>
           <dl className="mt-10 grid gap-6 border-y border-border py-7 sm:grid-cols-2 xl:grid-cols-4" style={{ borderTop: '2px solid var(--primary)' }}>
             {stats.map((s) => (
@@ -45,7 +45,7 @@ export default function App() {
         </section>
 
         <section id="work" className="mb-16 scroll-mt-6">
-          <h2 className="mb-6 font-fraunces text-3xl font-semibold">Selected work</h2>
+          <h2 className="mb-6 font-fraunces text-3xl font-semibold">What I've Built</h2>
           <div className="grid gap-6 md:grid-cols-2">
             {work.map((w) => (
               <article key={w.title} className="border-t-2 border-primary pt-4">
